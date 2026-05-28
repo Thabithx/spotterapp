@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette -->
+    <color name="primary">#047857</color> <!-- Dark Emerald Green -->
+    <color name="primary_variant">#065F46</color> <!-- Deep Forest Green -->
+    <color name="secondary">#064E3B</color> <!-- Rich Dark Green -->
+    <color name="accent">#10B981</color> <!-- Emerald Accent -->
+    <color name="rating_gold">#FFB000</color> <!-- Star Gold -->
+
+    <!-- Neutral Colors -->
+    <color name="black">#1F2937</color> <!-- Modern Dark Charcoal -->
+    <color name="white">#FFFFFF</color>
+    <color name="background">#FFFFFF</color>
+    <color name="background_soft">#F0FDFA</color> <!-- Soft Mint Background -->
+    <color name="border_light">#E5E7EB</color> <!-- Modern light border -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#717171</color>
+    <color name="text_hint">#B0B0B0</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Translucent overlays -->
+    <color name="overlay_dark">#99000000</color>
+    <color name="overlay_light">#33FFFFFF</color>
+</resources>

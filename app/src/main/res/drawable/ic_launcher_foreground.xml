@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Green location pin (the "o" in Spotter) centered in the safe zone -->
+    <!-- Pin body -->
+    <path
+        android:fillColor="#047857"
+        android:pathData="M54,24
+            C42.95,24 34,32.95 34,44
+            C34,58 54,80 54,80
+            C54,80 74,58 74,44
+            C74,32.95 65.05,24 54,24z" />
+
+    <!-- White circle cutout in the pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,36
+            C49.58,36 46,39.58 46,44
+            C46,48.42 49.58,52 54,52
+            C58.42,52 62,48.42 62,44
+            C62,39.58 58.42,36 54,36z" />
+
+</vector>

@@ -1,0 +1,10 @@
+## This file is an example of local.properties.
+# Copy this file to "local.properties" in the root directory and supply your actual keys.
+# Do NOT check local.properties into git!
+
+# Location of the SDK.
+sdk.dir=/Users/thabith/Library/Android/sdk
+
+# Spotter API Keys
+google_maps_key=YOUR_GOOGLE_MAPS_API_KEY
+openweather_api_key=YOUR_OPENWEATHER_API_KEY

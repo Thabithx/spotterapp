@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "681913054793",
+    "project_id": "spotter-eafde",
+    "storage_bucket": "spotter-eafde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681913054793:android:177484a8b79976d50a7198",
+        "android_client_info": {
+          "package_name": "com.example.spotter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOXS-kKOVsld0lRsSTvnr2PY7fn5G7xbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
