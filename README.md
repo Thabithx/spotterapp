@@ -1,11 +1,3 @@
-# Spotter 🌍
-
-Spotter is a modern, dark-green themed travel branding application that integrates dynamic maps, weather reports, and interactive place discovery.
-
-This repository is configured to keep all developer-specific API credentials and configuration files completely private and secure. Follow the steps below to set up your own local environment and start contributing!
-
----
-
 ## 🚀 Getting Started
 
 Follow these step-by-step instructions to get the application running on your local machine.
